@@ -17,7 +17,11 @@ We are not responsible for any damage caused by this mod.<br>
 <br>
 
 # Roles
-In Preparation now...
+|Role Name|Roles Team|Roles Supplement|
+|---------|----------|----------------|
+|Sheriff|Crewmate|Pluralized Role|
+|Jester|Neutral||
+|Engineer|Crewmate|Pluralized Role|
 
 # Releases
 Click to need version's "Download" Button.
