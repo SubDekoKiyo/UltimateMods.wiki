@@ -1,5 +1,5 @@
 <p align="center">
-<a><img src="https://github.com/Dekokiyo/UltimateMods/blob/main/Images/UltimateMods.png"></a>
+<a><img src="https://github.com/Dekokiyo/UltimateMods/blob/main/Images/UltimateModsWiki.png"></a>
 <a href="https://github.com/SubmergedAmongUs/Submerged"><img src="https://github.com/Dekokiyo/UltimateMods/blob/main/Images/Submerged.png"></a>
 <a href="https://discord.gg/hNs7fB5ABQ"><img src="https://github.com/Dekokiyo/UltimateMods/blob/main/Images/Discord.png"></a>
 </p>
