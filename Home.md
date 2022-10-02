@@ -14,5 +14,5 @@ This mod is not affiliated with Among Us or Innersloth LLC,
 ## Launguages
 <p align="center">
 <a href="https://github.com/Dekokiyo/UltimateMods">English</a>
-<a href="https://github.com/Dekokiyo/UltimateMods/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E">日本語</a>
+<a href="https://github.com/Dekokiyo/UltimateMods/wiki/Japanese">日本語</a>
 </p>
