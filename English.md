@@ -23,6 +23,11 @@ We are not responsible for any damage caused by this mod.<br>
 |Jester|Neutral||
 |Engineer|Crewmate|Pluralized Role|
 
+# Modifiers
+|Modifier Name|Modifier Supplement|
+|-------------|-------------------|
+|Opportunist|Pluralized Modifier|
+
 # Releases
 Click to need version's "Download" Button.
 | AmongUs Version | Mod Version | Download Link |
