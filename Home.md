@@ -13,6 +13,6 @@ This mod is not affiliated with Among Us or Innersloth LLC,
 
 ## Launguages
 <p align="center">
-<a href="https://github.com/Dekokiyo/UltimateMods">English</a>
+<a href="https://github.com/Dekokiyo/UltimateMods/wiki/English">English</a>
 <a href="https://github.com/Dekokiyo/UltimateMods/wiki/Japanese">日本語</a>
 </p>
