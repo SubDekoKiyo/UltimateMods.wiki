@@ -59,7 +59,7 @@ Strong random generator System is made by this mod.
 - [Town of Host](https://github.com/tukasa0001/TownOfHost) from [Empty Bottle](https://github.com/tukasa0001)<br>
 Some ideas come from this mod.
 - [Nebula on the Ship](https://github.com/Dolly1016/Nebula) from [Dolly](https://github.com/Dolly1016)<br>
-I used the translation system as a reference.
+Some roles ideas is made by this mod.
 
 ## Button Sprites
 - [Irasutoya](https://www.irasutoya.com/)<br>
