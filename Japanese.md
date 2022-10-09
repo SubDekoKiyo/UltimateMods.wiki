@@ -59,6 +59,8 @@ Yoppy(よっキング)のおかげでこのModは完成しました。 ~~**(感�
 強化版乱数生成機はこのModを基に作成しれました。
 - [Town of Host](https://github.com/tukasa0001/TownOfHost) 作者:[空き瓶](https://github.com/tukasa0001)<br>
 いくつかの役職のアイデアやソースコードの参考にしています。
+- [Nebula on the Ship](https://github.com/Dolly1016/Nebula) 作者:[Dolly](https://github.com/Dolly1016)<br>
+翻訳システムの参考にしました。
 
 ## ボタンの画像
 - [いらすとや](https://www.irasutoya.com/)<br>
