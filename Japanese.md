@@ -40,7 +40,7 @@
 多くの役職とソースコードはこのModのものです。
 - [TheOtherRoles+](https://github.com/tomarai/TheOtherRoles) 作者:[tomarai](https://github.com/tomarai)<br>
 AirShipの昇降機サボの制限時間システムの参考にしました。
-- [TheOtherRolesGM](https://github.com/yukinogatari/TheOtherRoles-GM) 作者:[Yukinogatari](https://github.com/yukinogatari)<br>
+- [TheOtherRolesGM](https://github.com/yukinogatari/TheOtherRoles-GM) 作者:[Dusk](https://github.com/yukinogatari)<br>
 オーバーレイ、役職システムやソースコードを使用しています。
 - [TheOtherRolesGM Haoming](https://github.com/haoming37/TheOtherRoles-GM-Haoming) 作者:[Haoming](https://github.com/haoming37)<br>
 強化版乱数生成機や属性役職システム、一部のソースコードはこのModのものです。
