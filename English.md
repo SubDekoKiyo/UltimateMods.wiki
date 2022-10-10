@@ -40,7 +40,7 @@ Click to need version's "Download" Button.
 Many roles ideas and source code are made by this mod.
 - [TheOtherRoles+](https://github.com/tomarai/TheOtherRoles) from [tomarai](https://github.com/tomarai)<br>
 AirShip Reactor Duration System is made by this mod.
-- [TheOtherRolesGM](https://github.com/yukinogatari/TheOtherRoles-GM) from [Yukinogatari](https://github.com/yukinogatari)<br>
+- [TheOtherRolesGM](https://github.com/yukinogatari/TheOtherRoles-GM) from [Dusk](https://github.com/yukinogatari)<br>
 Many roles ideas and source code are made by this mod.
 - [TheOtherRolesGM Haoming](https://github.com/haoming37/TheOtherRoles-GM-Haoming) from [Haoming](https://github.com/haoming37)<br>
 Strong random generator System, Modifier System and some source code are made by this mod.
