@@ -44,8 +44,6 @@ AirShip Reactor Duration System is made by this mod.
 Many roles ideas and source code are made by this mod.
 - [TheOtherRolesGM Haoming](https://github.com/haoming37/TheOtherRoles-GM-Haoming) from [Haoming](https://github.com/haoming37)<br>
 Strong random generator System, Modifier System and some source code are made by this mod.
-- [Super New Roles](https://github.com/ykundesu/SuperNewRoles) from [Yoppy](https://github.com/ykundesu)<br>
-Thanks to Yoppy the mod was completed. ~~**(Maybe)**~~
 - [Town of Plus](https://github.com/tugaru1975/TownOfPlus) from [tugaru1975](https://github.com/tugaru1975) And [Town of Super](https://github.com/reitou-mugicha/TownOfSuper) from [reitou-mugicha](https://github.com/reitou-mugicha)<br>
 Custom Overlay System ideas and more source code are made by this mod.
 - [Town of Us-R](https://github.com/eDonnes124/Town-Of-Us-R) from [eDonnes124](https://github.com/eDonnes124)<br>
