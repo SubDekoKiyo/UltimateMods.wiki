@@ -44,8 +44,6 @@ AirShipの昇降機サボの制限時間システムの参考にしました。
 オーバーレイ、役職システムやソースコードを使用しています。
 - [TheOtherRolesGM Haoming](https://github.com/haoming37/TheOtherRoles-GM-Haoming) 作者:[Haoming](https://github.com/haoming37)<br>
 強化版乱数生成機や属性役職システム、一部のソースコードはこのModのものです。
-- [Super New Roles](https://github.com/ykundesu/SuperNewRoles) 作者:[どつきんぐ](https://github.com/ykundesu)<br>
-Yoppy(よっキング)のおかげでこのModは完成しました。 ~~**(感謝感謝！)**~~
 - [Town of Plus](https://github.com/tugaru1975/TownOfPlus) 作者:[tugaru1975](https://github.com/tugaru1975)
 - [Town of Super](https://github.com/reitou-mugicha/TownOfSuper) 作者:[冷凍麦茶](https://github.com/reitou-mugicha)<br>
 これらのModのカスタムオーバーレイを参考に新しいオーバーレイを作成しました。
