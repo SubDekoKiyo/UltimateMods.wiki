@@ -59,6 +59,12 @@ Some ideas come from this mod.
 - [Nebula on the Ship](https://github.com/Dolly1016/Nebula) from [Dolly](https://github.com/Dolly1016)<br>
 Some roles ideas is made by this mod.
 
+## System
+- [BepInEx](https://github.com/BepInEx/BepInEx) and Harmony
+Use for Patching Game Assemblies.
+- [Essentials](https://github.com/DorCoMaNdO/Reactor-Essentials)
+Custom game options idea and source code.
+
 ## Button Sprites
 - [Irasutoya](https://www.irasutoya.com/)<br>
 Some Buttons Sprites Textures are come from this site.
