@@ -60,6 +60,12 @@ AirShipの昇降機サボの制限時間システムの参考にしました。
 - [Nebula on the Ship](https://github.com/Dolly1016/Nebula) 作者:[Dolly](https://github.com/Dolly1016)<br>
 いくつかの役職のアイデアやソースコードの参考にしています。
 
+## システム
+- [BepInEx](https://github.com/BepInEx/BepInEx) and Harmony
+ゲームアセンブリのパッチに使用しています。
+- [Essentials](https://github.com/DorCoMaNdO/Reactor-Essentials)
+カスタムゲームオプションのアイデア元かつソースコードを使用しています。
+
 ## ボタンの画像
 - [いらすとや](https://www.irasutoya.com/)<br>
 多くのボタンの絵はこのサイトの素材です。
