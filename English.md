@@ -22,6 +22,10 @@ We are not responsible for any damage caused by this mod.<br>
 |Sheriff|Crewmate|Pluralized Role|
 |Jester|Neutral||
 |Engineer|Crewmate|Pluralized Role|
+|Custom Impostor|Impostor|Pluralized Role|
+|Under Taker|Impostor||
+|Bounty Hunter|Impostor||
+|Madmate|Crewmate|Pluralized Role|
 
 # Modifiers
 |Modifier Name|Modifier Supplement|
@@ -79,12 +83,8 @@ Show number of tasks for everyone if you died.
 Show roles for everyone if you died.
 - Ghosts See Votes<br>
 Show vote if you died.
-- ~~Show Role Summary<br>
-Show result when the game end.~~
 - Hide Nameplates<br>
 Hide nameplates picture when during the emergency meeting.
-- Hide Task Arrows<br>
-Hide task arrows (It has a little bugs).
 
 ## Game Options
 - Random Generator (Y/N)<br>
@@ -94,6 +94,7 @@ Enhance random number generation to prevent biased job title assignments.
 - Can't Self Vote (Y/N)
 - Can Simultaneous Progress Med Bay Scan (Y/N)
 - NameTag doesn't Cross the Wall (Y/N)
+- Hide Player Name (Y/N)
 - Refund Votes on Death Player (Y/N)
 - Enable Random Maps (Y/N)
 - Restrict Special Devices (Y/N)
