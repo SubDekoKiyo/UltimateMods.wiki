@@ -20,7 +20,12 @@ We are not responsible for any damage caused by this mod.<br>
 |Role Name|Roles Team|Roles Supplement|
 |---------|----------|----------------|
 |Sheriff|Crewmate|Pluralized Role|
-|Jester|Neutral||
+|Jestte|Pluralized Role|
+
+# Modifiers
+|Modifier Name|Modifier Supplement|
+|-------------|-------------------|
+|Opportunist|Pluralized Moder|Neutral||
 |Engineer|Crewmate|Pluralized Role|
 |Custom Impostor|Impostor|Pluralized Role|
 |Under Taker|Impostor||
@@ -31,6 +36,12 @@ We are not responsible for any damage caused by this mod.<br>
 |Modifier Name|Modifier Supplement|
 |-------------|-------------------|
 |Opportunist|Pluralized Modifier|
+
+# How to Install?
+1. Download zip File.
+2. Open the AmongUs Directory.
+3. Extract the zip and put all the 2 folders and 4 files inside where **Among Us.exe** is.
+4. Run the Game and Enjoy!
 
 # Releases
 Click to need version's "Download" Button.
