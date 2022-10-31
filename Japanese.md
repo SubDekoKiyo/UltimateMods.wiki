@@ -42,7 +42,7 @@
 必要なバージョンの「ダウンロード」ボタンを押して、ファイルをダウンロードします。
 | AmongUsのバージョン | Modのバージョン | ダウンロードリンク |
 |-----------------|-------------|---------------|
-|2022.10.25s|1.0.0|[ダウンロード](https://github.com/Dekokiyo/UltimateMods/releases/download/1.0/UltimateMods1.0.0.zip)|
+|2022.10.25s|1.0.0|[ダウンロード](https://github.com/Dekokiyo/UltimateMods/releases/download/1.0.0/UltimateMods1.0.0.zip)|
 
 # クレジット
 ## 他のAmongUsのMod
