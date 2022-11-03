@@ -20,12 +20,7 @@ We are not responsible for any damage caused by this mod.<br>
 |Role Name|Roles Team|Roles Supplement|
 |---------|----------|----------------|
 |Sheriff|Crewmate|Pluralized Role|
-|Jestte|Pluralized Role|
-
-# Modifiers
-|Modifier Name|Modifier Supplement|
-|-------------|-------------------|
-|Opportunist|Pluralized Moder|Neutral||
+|Jester|Pluralized Role|
 |Engineer|Crewmate|Pluralized Role|
 |Custom Impostor|Impostor|Pluralized Role|
 |Under Taker|Impostor||
@@ -35,7 +30,7 @@ We are not responsible for any damage caused by this mod.<br>
 # Modifiers
 |Modifier Name|Modifier Supplement|
 |-------------|-------------------|
-|Opportunist|Pluralized Modifier|
+|Opportunist|Pluralized Moder|Neutral||
 
 # How to Install?
 1. Download zip File.
