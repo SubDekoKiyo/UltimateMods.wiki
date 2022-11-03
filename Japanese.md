@@ -111,3 +111,9 @@ AirShipの昇降機サボの制限時間システムの参考にしました。
 アーカイブのアドミン有効化 (Y/N) <br>
 コックピットのアドミン有効化 (Y/N) <br>
 AirShip昇降機制限時間 (10~600) <br>
+
+## 翻訳システム
+Among Us.exeがあるディレクトリにあるLanguageフォルダ内にLanguage(言語名).datファイルを追加すると、<br>
+そのファイル名の言語の時にファイル内のデータが使用されます。<br>
+英語と日本語が標準搭載、その他言語は個別でダウンロードすることで使用可能です。<br>
+言語ファイルの生成方法は[Readmeの説明](https://github.com/Dekokiyo/UltimateMods#how-to-make-translation-file)をご覧ください。
