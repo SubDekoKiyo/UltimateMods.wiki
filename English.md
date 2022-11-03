@@ -115,3 +115,9 @@ Old AirShip Admin System (Y/N) <br>
 Enable Archive Admin (Y/N) <br>
 Enable Cockpit Admin (Y/N) <br>
 AirShip Reactor Duration (10~600) <br>
+
+# Translate System
+If you add a Language (language name).dat file in the Language folder in the directory with Among Us.exe,<br>
+The data in the file will be used at the time of the language of that file name.<br>
+English and Japanese are installed as standard, and other languages can be used by downloading them separately.<br>
+Please refer to the Readme for how to generate the language file.
