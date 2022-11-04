@@ -76,6 +76,8 @@ AirShipの昇降機サボの制限時間システムの参考にしました。
 ゲームアセンブリのパッチに使用しています。
 - [Essentials](https://github.com/DorCoMaNdO/Reactor-Essentials)
 カスタムゲームオプションのアイデア元かつソースコードを使用しています。
+- [MersenneTwister](https://github.com/vpmedia/template-unity/blob/master/Framework/Assets/Frameworks/URandom/MersenneTwister.cs)
+乱数生成システムに使用しています。
 
 ## ボタンの画像
 - [いらすとや](https://www.irasutoya.com/)<br>
