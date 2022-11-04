@@ -70,6 +70,8 @@ AirShipの昇降機サボの制限時間システムの参考にしました。
 いくつかの役職のアイデアやソースコードの参考にしています。
 - [Nebula on the Ship](https://github.com/Dolly1016/Nebula) 作者:[Dolly](https://github.com/Dolly1016)<br>
 いくつかの役職のアイデアやソースコードの参考にしています。
+- [SuperNewRoles](https://github.com/ykundesu/SuperNewRoles)<br>
+いくつかの役職のアイデア元になっています。
 
 ## システム
 - [BepInEx](https://github.com/BepInEx/BepInEx) and Harmony
