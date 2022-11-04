@@ -69,6 +69,8 @@ A strong random generator System is made by this mod.
 Some ideas come from this mod.
 - [Nebula on the Ship](https://github.com/Dolly1016/Nebula) from [Dolly](https://github.com/Dolly1016)<br>
 Some role ideas are made by this mod.
+- [SuperNewRoles](https://github.com/ykundesu/SuperNewRoles)<br>
+Some role ideas are made by this mod.
 
 ## System
 - [BepInEx](https://github.com/BepInEx/BepInEx) and Harmony
