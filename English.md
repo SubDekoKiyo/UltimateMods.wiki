@@ -75,6 +75,8 @@ Some role ideas are made by this mod.
 Use for Patching Game Assemblies.
 - [Essentials](https://github.com/DorCoMaNdO/Reactor-Essentials)
 Custom game options ideas and source code.
+- [MersenneTwister](https://github.com/vpmedia/template-unity/blob/master/Framework/Assets/Frameworks/URandom/MersenneTwister.cs)
+Use for Generate Random number System.
 
 ## Button Sprites
 - [Irasutoya](https://www.irasutoya.com/)<br>
