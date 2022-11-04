@@ -10,7 +10,7 @@ This mod is not affiliated with Among Us or Innersloth LLC,
 
 This is Subsequent Mod of [TheOtherRolesGM-KiyoMugi-Edition](https://github.com/Dekokiyo/TheOtherRolesGM-KiyoMugi-Edition/).<br>
 Most of the functions are inherited from this mod.<br>
-Please use at your own risk.<br>
+Please use it at your own risk.<br>
 We are not responsible for any damage caused by this mod.<br>
 <br>
 **We have confirmed the compatibility of the Steam version, but the Epic version is unknown.**
@@ -33,7 +33,7 @@ We are not responsible for any damage caused by this mod.<br>
 |Opportunist|Pluralized Moder|Neutral||
 
 # How to Install?
-1. Download zip File.
+1. Download the zip File.
 2. Open the AmongUs Directory.
 3. Extract the zip and put all the 2 folders and 4 files inside where **Among Us.exe** is.
 4. Run the Game and Enjoy!
@@ -54,42 +54,47 @@ AirShip Reactor Duration System is made by this mod.
 - [TheOtherRolesGM](https://github.com/yukinogatari/TheOtherRoles-GM) from [Dusk](https://github.com/yukinogatari)<br>
 Many roles ideas and source code are made by this mod.
 - [TheOtherRolesGM Haoming](https://github.com/haoming37/TheOtherRoles-GM-Haoming) from [Haoming](https://github.com/haoming37)<br>
-Strong random generator System, Modifier System and some source code are made by this mod.
+A strong random generator System, a Modifier System, and some source code are made by this mod.
 - [Town of Plus](https://github.com/tugaru1975/TownOfPlus) from [tugaru1975](https://github.com/tugaru1975) And [Town of Super](https://github.com/reitou-mugicha/TownOfSuper) from [reitou-mugicha](https://github.com/reitou-mugicha)<br>
 Custom Overlay System ideas and more source code are made by this mod.
 - [Town of Us-R](https://github.com/eDonnes124/Town-Of-Us-R) from [eDonnes124](https://github.com/eDonnes124)<br>
-Some roles ideas is made by this mod.
+Some role ideas are made by this mod.
 -  [Town of Impostors](https://github.com/Town-of-Impostors/TownOfImpostors) from [TeamToI](https://github.com/Town-of-Impostors)<br>
-Some roles ideas is made by this mod.
+Some role ideas are made by this mod.
 - [Las Monjas](https://github.com/KiraYamato94/LasMonjas) from [KiraYamato94](https://github.com/KiraYamato94)<br>
 Some roles ideas and source code are made by this mod.
 - [Extreme Roles](https://github.com/yukieiji/ExtremeRoles) from [yukieiji](https://github.com/yukieiji)<br>
-Strong random generator System is made by this mod.
+A strong random generator System is made by this mod.
 - [Town of Host](https://github.com/tukasa0001/TownOfHost) from [Empty Bottle](https://github.com/tukasa0001)<br>
 Some ideas come from this mod.
 - [Nebula on the Ship](https://github.com/Dolly1016/Nebula) from [Dolly](https://github.com/Dolly1016)<br>
-Some roles ideas is made by this mod.
+Some role ideas are made by this mod.
 
 ## System
 - [BepInEx](https://github.com/BepInEx/BepInEx) and Harmony
 Use for Patching Game Assemblies.
 - [Essentials](https://github.com/DorCoMaNdO/Reactor-Essentials)
-Custom game options idea and source code.
+Custom game options ideas and source code.
 
 ## Button Sprites
 - [Irasutoya](https://www.irasutoya.com/)<br>
-Some Buttons Sprites Textures are come from this site.
+Some Buttons Sprites Textures come from this site.
 - [Fukidashi Design](https://fukidesign.com/)<br>
-Button Background Textures is come from this site.
+Button Background Textures come from this site.
+
+## Sound Data
+- [SoundEffect Lab](https://soundeffect-lab.info/)<br>
+The same sound data come from this site.
+Other sounds were made by DekoKiyo.
 
 # Settings
 ## Client Options
 - Ghosts See Remaining Tasks<br>
-Show number of tasks for everyone if you died.
+Show the number of tasks for everyone if you died.
 - Ghosts See Roles<br>
 Show roles for everyone if you died.
 - Ghosts See Votes<br>
-Show vote if you died.
+Show a vote if you died.
 - Hide Nameplates<br>
 Hide nameplates picture when during the emergency meeting.
 
