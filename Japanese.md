@@ -16,21 +16,39 @@
 **Steam版の互換性は確認していますが、Epic版は動作未確認です。間違った処理が行われる可能性があると考えられます。**
 <br>
 
-# 役職
-|役職名|陣営|補足|
-|---------|----------|----------------|
-|シェリフ|クルーメイト|複数人適用可能|
-|ジェスター|第三陣営||
-|エンジニア|クルーメイト|複数人適用可能|
-|カスタムインポスター|インポスター|複数人適用可能|
-|アンダーテイカー|インポスター||
-|バウンティハンター|インポスター||
-|マッドメイト|クルーメイト|複数人適用可能|
+# クルーメイト役職
+|役職名|最大付与人数|
+|:----:|:---------:|
+|シェリフ|15人|
+|パン屋|15人|
+|エンジニア|15人|
+|マッドメイト|15人|
+|シーア|15人|
+|スニッチ|15人|
+|アルトルイスト|1人だけ|
 
-# 属性
-|属性名|補足|
-|------|----|
-|オポチュニスト|複数人適用可能|
+# インポスター役職
+|役職名|最大付与人数|
+|:----:|:---------:|
+|カスタムインポスター|15人|
+|アンダーテイカー|1人だけ|
+|逆境|1人だけ|
+|バウンティハンター|1人だけ|
+|テレポーター|1人だけ|
+|イビルハッカー|1人だけ|
+
+# 第三陣営役職
+|役職名|最大付与人数|
+|:----:|:---------:|
+|ジェスター|1人だけ|
+|アーソニスト|1人だけ|
+|ジャッカル|1人だけ|
+|サイドキック|1人だけ|
+
+# 属性約食
+|属性名|最大付与人数|
+|:----:|:---------:|
+|オポチュニスト|15人|
 
 # 導入方法
 1. zipファイルをダウンロードする。
@@ -39,11 +57,14 @@
 4. 起動する。
 
 # リリース
-必要なバージョンの「ダウンロード」ボタンを押して、ファイルをダウンロードします。
+必要なバージョンの「Download」ボタンを押して、ファイルをダウンロードします。
 | AmongUsのバージョン | Modのバージョン | ダウンロードリンク |
-|-----------------|-------------|---------------|
-|2022.10.25s|1.0.1|[ダウンロード](https://github.com/Dekokiyo/UltimateMods/releases/download/1.0.1/UltimateMods1.0.1.zip)|
-|2022.10.25s|1.0.0|[ダウンロード](https://github.com/Dekokiyo/UltimateMods/releases/download/1.0.0/UltimateMods1.0.0.zip)|
+|:------------------:|:--------------:|:----------------:|
+|2022.12.8s|1.2.0.1|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.2.0.1/UltimateMods1.2.0.1.zip)|
+|2022.10.25s|1.2.0|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.2.0/UltimateMods1.2.0.zip)|
+|2022.10.25s|1.1.0|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.1.0/UltimateMods1.1.0.zip)|
+|2022.10.25s|1.0.1|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.0.1/UltimateMods1.0.1.zip)|
+|2022.10.25s|1.0.0|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.0.0/UltimateMods1.0.0.zip)|
 
 # クレジット
 ## 他のAmongUsのMod
@@ -53,7 +74,7 @@
 AirShipの昇降機サボの制限時間システムの参考にしました。
 - [TheOtherRolesGM](https://github.com/yukinogatari/TheOtherRoles-GM) 作者:[Dusk](https://github.com/yukinogatari)<br>
 オーバーレイ、役職システムやソースコードを使用しています。
-- [TheOtherRolesGM Haoming](https://github.com/haoming37/TheOtherRoles-GM-Haoming) 作者:[Haoming](https://github.com/haoming37)<br>
+- TheOtherRolesGM Haoming 作者:[Haoming](https://github.com/haoming37)<br>
 強化版乱数生成機や属性役職システム、一部のソースコードはこのModのものです。
 - [Town of Plus](https://github.com/tugaru1975/TownOfPlus) 作者:[tugaru1975](https://github.com/tugaru1975)
 - [Town of Super](https://github.com/reitou-mugicha/TownOfSuper) 作者:[冷凍麦茶](https://github.com/reitou-mugicha)<br>
@@ -70,7 +91,7 @@ AirShipの昇降機サボの制限時間システムの参考にしました。
 いくつかの役職のアイデアやソースコードの参考にしています。
 - [Nebula on the Ship](https://github.com/Dolly1016/Nebula) 作者:[Dolly](https://github.com/Dolly1016)<br>
 いくつかの役職のアイデアやソースコードの参考にしています。
-- [SuperNewRoles](https://github.com/ykundesu/SuperNewRoles)<br>
+- [SuperNewRoles](https://github.com/ykundesu/SuperNewRoles) 作者:[よっキング](https://github.com/ykundesu)<br>
 いくつかの役職のアイデア元になっています。
 
 ## システム
@@ -79,7 +100,7 @@ AirShipの昇降機サボの制限時間システムの参考にしました。
 - [Essentials](https://github.com/DorCoMaNdO/Reactor-Essentials)
 カスタムゲームオプションのアイデア元かつソースコードを使用しています。
 - [MersenneTwister](https://github.com/vpmedia/template-unity/blob/master/Framework/Assets/Frameworks/URandom/MersenneTwister.cs)
-乱数生成システムに使用しています。
+乱数生成システムに使用していました。
 
 ## ボタンの画像
 - [いらすとや](https://www.irasutoya.com/)<br>
@@ -100,8 +121,12 @@ AirShipの昇降機サボの制限時間システムの参考にしました。
 死んでいると、全員の役職が分かります。
 - 幽霊時全員の投票先が見える<br>
 死んでいると、全員の投票先が見えます。
+- 最終結果を表示<br>
+ゲーム終了時に、そのゲームの情報を表示します。
 - ネームプレートを非表示にする<br>
 緊急会議の間、自視点だけ全員のネームプレートの絵を強制的に無地のものに変更します。
+- カスタムサウンドを使用する<br>
+いろいろな場面でMod専用の音声を使用します。
 
 ## ゲーム設定
 - 強化版乱数生成機 (Y/N)<br>
@@ -121,9 +146,3 @@ AirShipの昇降機サボの制限時間システムの参考にしました。
 アーカイブのアドミン有効化 (Y/N) <br>
 コックピットのアドミン有効化 (Y/N) <br>
 AirShip昇降機制限時間 (10~600) <br>
-
-## 翻訳システム
-Among Us.exeがあるディレクトリにあるLanguageフォルダ内にLanguage(言語名).datファイルを追加すると、<br>
-そのファイル名の言語の時にファイル内のデータが使用されます。<br>
-英語と日本語が標準搭載、その他言語は個別でダウンロードすることで使用可能です。<br>
-言語ファイルの生成方法は[Readmeの説明](https://github.com/Dekokiyo/UltimateMods#how-to-make-translation-file)をご覧ください。

@@ -16,21 +16,39 @@ We are not responsible for any damage caused by this mod.<br>
 **We have confirmed the compatibility of the Steam version, but the Epic version is unknown.**
 <br>
 
-# Roles
-|Role Name|Roles Team|Roles Supplement|
-|---------|----------|----------------|
-|Sheriff|Crewmate|Pluralized Role|
-|Jester|Pluralized Role|
-|Engineer|Crewmate|Pluralized Role|
-|Custom Impostor|Impostor|Pluralized Role|
-|Under Taker|Impostor||
-|Bounty Hunter|Impostor||
-|Madmate|Crewmate|Pluralized Role|
+# Crewmate Roles
+|Role Name|Max Assign Count|
+|---------|----------------|
+|Sheriff|15 Players|
+|Bakery|15 Players|
+|Engineer|15 Players|
+|Madmate|15 Players|
+|Seer|15 Players|
+|Snitch|15 Players|
+|Altruist|1 Player Only|
+
+# Impostor Roles
+|Role Name|Max Assign Count|
+|---------|----------------|
+|Custom Impostor|15 Players|
+|Under Taker|1 Player Only|
+|Adversity|1 Player Only|
+|Bounty Hunter|1 Player Only|
+|Teleporter|1 Player Only|
+|Evil Hacker|1 Player Only|
+
+# Neutral Roles
+|Role Name|Max Assign Count|
+|---------|----------------|
+|Jester|1 Player Only|
+|Arsonist|1 Player Only|
+|Jackal|1 Player Only|
+|Sidekick|1 Player Only|
 
 # Modifiers
-|Modifier Name|Modifier Supplement|
-|-------------|-------------------|
-|Opportunist|Pluralized Moder|Neutral||
+|Modifier Name|Max Assign Count|
+|-------------|----------------|
+|Opportunist|15 Players|
 
 # How to Install?
 1. Download the zip File.
@@ -41,7 +59,10 @@ We are not responsible for any damage caused by this mod.<br>
 # Releases
 Click to need the version's "Download" Button.
 | AmongUs Version | Mod Version | Download Link |
-|-----------------|-------------|---------------|
+|:---------------:|:-----------:|:-------------:|
+|2022.12.8s|1.2.0.1|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.2.0.1/UltimateMods1.2.0.1.zip)|
+|2022.10.25s|1.2.0|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.2.0/UltimateMods1.2.0.zip)|
+|2022.10.25s|1.1.0|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.1.0/UltimateMods1.1.0.zip)|
 |2022.10.25s|1.0.1|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.0.1/UltimateMods1.0.1.zip)|
 |2022.10.25s|1.0.0|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.0.0/UltimateMods1.0.0.zip)|
 
@@ -53,7 +74,7 @@ Many roles ideas and source code are made by this mod.
 AirShip Reactor Duration System is made by this mod.
 - [TheOtherRolesGM](https://github.com/yukinogatari/TheOtherRoles-GM) from [Dusk](https://github.com/yukinogatari)<br>
 Many roles ideas and source code are made by this mod.
-- [TheOtherRolesGM Haoming](https://github.com/haoming37/TheOtherRoles-GM-Haoming) from [Haoming](https://github.com/haoming37)<br>
+- TheOtherRolesGM Haoming from [Haoming](https://github.com/haoming37)<br>
 A strong random generator System, a Modifier System, and some source code are made by this mod.
 - [Town of Plus](https://github.com/tugaru1975/TownOfPlus) from [tugaru1975](https://github.com/tugaru1975) And [Town of Super](https://github.com/reitou-mugicha/TownOfSuper) from [reitou-mugicha](https://github.com/reitou-mugicha)<br>
 Custom Overlay System ideas and more source code are made by this mod.
@@ -69,7 +90,7 @@ A strong random generator System is made by this mod.
 Some ideas come from this mod.
 - [Nebula on the Ship](https://github.com/Dolly1016/Nebula) from [Dolly](https://github.com/Dolly1016)<br>
 Some role ideas are made by this mod.
-- [SuperNewRoles](https://github.com/ykundesu/SuperNewRoles)<br>
+- [SuperNewRoles](https://github.com/ykundesu/SuperNewRoles) from [ykudesu](https://github.com/ykundesu) <br>
 Some role ideas are made by this mod.
 
 ## System
@@ -78,7 +99,7 @@ Use for Patching Game Assemblies.
 - [Essentials](https://github.com/DorCoMaNdO/Reactor-Essentials)
 Custom game options ideas and source code.
 - [MersenneTwister](https://github.com/vpmedia/template-unity/blob/master/Framework/Assets/Frameworks/URandom/MersenneTwister.cs)
-Use for Generate Random number System.
+Use for Generate Random number System before.
 
 ## Button Sprites
 - [Irasutoya](https://www.irasutoya.com/)<br>
@@ -99,12 +120,14 @@ Show the number of tasks for everyone if you died.
 Show roles for everyone if you died.
 - Ghosts See Votes<br>
 Show a vote if you died.
+- Show Role Summary<br>
+When the game ends, detailed information about the game will be displayed.
 - Hide Nameplates<br>
 Hide nameplates picture when during the emergency meeting.
+- Enable Custom Sounds<br>
+Use Custom Sounds on various occasions.
 
 ## Game Options
-- Random Generator (Y/N)<br>
-Enhance random number generation to prevent biased job title assignments.
 - Maximum Can Emergency Meetings (0~15)
 - Can't Skip Vote (Y/N)
 - Can't Self Vote (Y/N)
@@ -120,9 +143,3 @@ Old AirShip Admin System (Y/N) <br>
 Enable Archive Admin (Y/N) <br>
 Enable Cockpit Admin (Y/N) <br>
 AirShip Reactor Duration (10~600) <br>
-
-# Translate System
-If you add a Language (language name).dat file in the Language folder in the directory with Among Us.exe,<br>
-The data in the file will be used at the time of the language of that file name.<br>
-English and Japanese are installed as standard, and other languages can be used by downloading them separately.<br>
-Please refer to the Readme for how to generate the language file.
