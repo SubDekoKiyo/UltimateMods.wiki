@@ -2,6 +2,10 @@
 
 # UltimateMods
 <p align="center">
+This mod is not affiliated with Among Us or Innersloth LLC,
+<br>and the content contained therein is not endorsed or otherwise sponsored by Innersloth LLC.
+<br>Portions of the materials contained herein are property of Innersloth LLC. © Innersloth LLC.
+<br><br>
 この Mod は、AmongUs または Innersloth LLC と提携しておらず、<br>
 これに含まれるコンテンツは、Innersloth LLC によって承認またはその他の形で後援されているわけではありません。<br>
 ここに含まれる素材の一部は、Innersloth LLC の著作権によって保護されています。© Innersloth LLC
