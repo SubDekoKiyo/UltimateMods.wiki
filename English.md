@@ -60,6 +60,7 @@ We are not responsible for any damage caused by this mod.<br>
 Click to need the version's "Download" Button.
 | AmongUs Version | Mod Version | Download Link |
 |:---------------:|:-----------:|:-------------:|
+|2022.12.8s|1.3.0|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.3.0/UltimateMods1.3.0.zip)|
 |2022.12.8s|1.2.0.1|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.2.0.1/UltimateMods1.2.0.1.zip)|
 |2022.10.25s|1.2.0|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.2.0/UltimateMods1.2.0.zip)|
 |2022.10.25s|1.1.0|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.1.0/UltimateMods1.1.0.zip)|

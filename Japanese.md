@@ -64,6 +64,7 @@ This mod is not affiliated with Among Us or Innersloth LLC,
 必要なバージョンの「Download」ボタンを押して、ファイルをダウンロードします。
 | AmongUsのバージョン | Modのバージョン | ダウンロードリンク |
 |:------------------:|:--------------:|:----------------:|
+|2022.12.8s|1.3.0|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.3.0/UltimateMods1.3.0.zip)|
 |2022.12.8s|1.2.0.1|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.2.0.1/UltimateMods1.2.0.1.zip)|
 |2022.10.25s|1.2.0|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.2.0/UltimateMods1.2.0.zip)|
 |2022.10.25s|1.1.0|[Download](https://github.com/Dekokiyo/UltimateMods/releases/download/1.1.0/UltimateMods1.1.0.zip)|
