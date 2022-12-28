@@ -113,6 +113,11 @@ Button Background Textures come from this site.
 The same sound data come from this site.
 Other sounds were made by DekoKiyo.
 
+## Custom Hats
+- [Mememura Hats](https://github.com/hinakkyu/TheOtherHats)<br>
+Author: Hinaney - [Twitter](https://twitter.com/__xxhina)<br>
+[License (Japanese)](https://github.com/hinakkyu/TheOtherHats/blob/master/LICENSE.md)
+
 # Settings
 ## Client Options
 - Ghosts See Remaining Tasks<br>

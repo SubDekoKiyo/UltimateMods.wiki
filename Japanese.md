@@ -118,6 +118,11 @@ AirShipの昇降機サボの制限時間システムの参考にしました。
 いくつかの効果音はこのサイトの素材です。
 その他はDekoKiyoが制作した音源です。
 
+## カスタムハット
+- [めめ村ハット](https://github.com/hinakkyu/TheOtherHats)<br>
+作者:ひなにい様 - [Twitter](https://twitter.com/__xxhina)<br>
+[ライセンス](https://github.com/hinakkyu/TheOtherHats/blob/master/LICENSE.md)
+
 # 設定
 ## クライアント設定
 - 幽霊時全員のタスク残量が見える<br>
